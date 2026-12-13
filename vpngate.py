@@ -89,7 +89,6 @@ DEFAULT_EDGE_HOSTS = [
     "www.csgo.com:443",
     "ip.sb:443",
     "www.cloudflare-cn.com:443",
-    # 以下为自定义
     "131.youxuan.cf.090227.xyz:443",
     "api.gzcrtw.com:443",
     "auto.dolby.dpdns.org:443",
@@ -181,6 +180,17 @@ DEFAULT_EDGE_HOSTS = [
     "zeas.top:443",
     "prompt.gzcrtw.com:443",
     "ahrefs.com:443",
+    # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
+    "saas.sin.fan:8443",
+    "cf.090227.xyz:8443",
+    "cloudflare.182682.xyz:8443",
+    "cf.877774.xyz:8443",
+    "cf.0sm.com:8443",
+    "openai.com:8443",
+    "www.shopify.com:8443",
+    "www.visa.com.sg:8443",
+    "icook.tw:8443",
+    "ip.sb:8443",
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
